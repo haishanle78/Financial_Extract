@@ -1,0 +1,4 @@
+{"id":"demo01","group":"标准","text":"2025-01-07，青泉科技开盘价18.20元，收盘价18.60元，成交量52万股。","expected":{"status":"single_stock","date":"2025-01-07","stock_name":"青泉科技","open_price":{"amount":"18.20","currency":"CNY"},"close_price":{"amount":"18.60","currency":"CNY"},"volume_text":"52万股","volume_shares":520000}}
+{"id":"demo02","group":"字段缺失","text":"北栖软件的收盘价为42美元，成交量80万手。","expected":{"status":"single_stock","date":null,"stock_name":"北栖软件","open_price":null,"close_price":{"amount":"42","currency":"USD"},"volume_text":"80万手","volume_shares":null}}
+{"id":"demo03","group":"无行情","text":"林雾科技将于2025-04-09召开股东大会。","expected":{"status":"no_quote","date":null,"stock_name":null,"open_price":null,"close_price":null,"volume_text":null,"volume_shares":null}}
+{"id":"demo04","group":"多股票","text":"栖鹭制造以12元开盘，南屿材料同日以31元收盘。","expected":{"status":"needs_review","date":null,"stock_name":null,"open_price":null,"close_price":null,"volume_text":null,"volume_shares":null}}
